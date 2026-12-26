@@ -14,13 +14,11 @@ function App() {
     <>
     <Router>
       <Routes>
+      <Route element={<LoginPage />} path='/'/>
       <Route element={<RegistrationForm />} path='signup'/>
       <Route element={<LoginPage />} path='login'/>
-       <Route element={<PricingPage />} path='pricing'/>
-        {/* <Route element={<FreePage />} path='free'/> */}
-        <Route element={<BillingForm />} path='billing'/>
-        {/* <Route element={<GoldPage />} path='gold'/>
-        <Route element={<PlatinumPage />} path='platinum'/> */}
+      <Route element={<PricingPage />} path='pricing'/>
+      <Route element={<BillingForm />} path='billing'/>
 
       </Routes>
       {/* <PricingPage /> */}
