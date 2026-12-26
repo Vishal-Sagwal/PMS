@@ -1,10 +1,6 @@
 // import SuperAdminRegistrationForm from "./components/SuperAdminRegistrationForm";
 import { Route, BrowserRouter as Router, Routes } from 'react-router-dom';//importing BrowserRouter, Routes, Route from react-router-dom
-
 import BillingForm from './components/BillingForm';
-// import GoldPage from './pages/GoldPage';
-// import PlatinumPage from './pages/PlatinumPage';
-// import FreePage from './pages/FreePage';
 import PricingPage from './components/PricingPage';
 import RegistrationForm from './components/RegistrationForm';
 import LoginPage from './components/LoginPage';

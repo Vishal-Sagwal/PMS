@@ -33,7 +33,7 @@ const RegistrationForm = () => {
             });
         }
         else {
-            if (response.response.amount === 0) {
+            if (result.response.amount === 0) {
                 navigate('/login')
             }
             else {
