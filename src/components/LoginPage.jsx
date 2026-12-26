@@ -62,7 +62,7 @@ const handleSignup = ()=>{
     autoComplete="off"
   >
     <Form.Item
-      label="EmailId"
+      label="Email Id"
       name="email"
       rules={[
         {
